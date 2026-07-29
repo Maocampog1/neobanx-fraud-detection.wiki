@@ -18,4 +18,4 @@ Consolidación y entrega del documento de Propuesta de Proyecto completo (contex
 _Por completar_
 
 ---
-[⬅ Volver al índice](Home.md)
+[⬅ Volver al índice](Home)
