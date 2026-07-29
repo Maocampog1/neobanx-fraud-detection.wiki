@@ -18,4 +18,4 @@ Informe técnico final; preparación y Sustentación Ejecutiva ante stakeholders
 _Por completar_
 
 ---
-[⬅ Volver al índice](Home.md)
+[⬅ Volver al índice](Home)
